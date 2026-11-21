@@ -5,6 +5,11 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.184 — 2026-11-21
+
+- **Play stirs like a hand in water again.** Circle the pointer in the menu bar, or sweep it back and forth, and the aurora curls into eddies that keep turning for a moment after you stop, with small ripples spreading out along the bar. A quick trip up to a menu, or along the menus with one open, stays the gentle nudge it was.
+- Settings › About and the menu bar icon's right-click menu say which kind of copy is running: the website download, Homebrew, the App Store, or a test build.
+
 ## 0.1.183 — 2026-11-20
 
 - **The panel now says when an agent has lost its connection.** If your internet drops, or the service is overloaded, a working agent's row reads "No connection to its API. Trying again, try 7 of 10." instead of going silent. (Claude Code only; it needs the copy of Aurora Glass from the website.)
