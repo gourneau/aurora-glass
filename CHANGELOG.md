@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.188 — 2026-12-02
+
+- **Aurora Glass can update itself.** When a newer version is out, press Update in Settings › About or on the menu bar panel's notice: it downloads with a progress bar (cancel any time), checks the download is signed by the same developer and notarized by Apple and matches the website's listed hash, moves this copy to the Trash, puts the new one in its place and restarts. Your settings and the `aurora` command keep working. Nothing downloads until you press Update, and if anything goes wrong the download from the website is one click away. This works from this version on; to get here, download it from the website once more.
+
 ## 0.1.187 — 2026-12-02
 
 - A license bought with a year of the hosted fleet (Aurora Glass + Fleet) says so in Settings › About, with Add to My Fleet to put the year on your fleet account.
