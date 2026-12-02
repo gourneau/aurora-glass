@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.185 — 2026-12-02
+
+- **You can buy a license, if you like.** Aurora Glass works fully either way and nothing ever stops working; a license supports its development and registers the app in your name. Settings › About has a License card with Buy a License and Enter License, and the website's welcome page after buying has a Register button that fills the key in for you. An unregistered copy says so quietly under the Settings sidebar's title. (Checkout is in test mode for now.)
+
 ## 0.1.184 — 2026-11-21
 
 - **Play stirs like a hand in water again.** Circle the pointer in the menu bar, or sweep it back and forth, and the aurora curls into eddies that keep turning for a moment after you stop, with small ripples spreading out along the bar. A quick trip up to a menu, or along the menus with one open, stays the gentle nudge it was.
