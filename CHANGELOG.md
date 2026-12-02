@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.189 — 2026-12-02
+
+- Behind the scenes: Update Now's restart no longer carries settings meant only for test runs into the restarted app. Nothing changes for you; if you have 0.1.188, this is a good first update to try Update Now on (Settings › About › Check for Updates).
+
 ## 0.1.188 — 2026-12-02
 
 - **Aurora Glass can update itself.** When a newer version is out, press Update in Settings › About or on the menu bar panel's notice: it downloads with a progress bar (cancel any time), checks the download is signed by the same developer and notarized by Apple and matches the website's listed hash, moves this copy to the Trash, puts the new one in its place and restarts. Your settings and the `aurora` command keep working. Nothing downloads until you press Update, and if anything goes wrong the download from the website is one click away. This works from this version on; to get here, download it from the website once more.
