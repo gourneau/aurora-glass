@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.186 — 2026-12-02
+
+- The hosted fleet is free for now, and Settings and setup now say so: it will probably be paid eventually, since it means running and looking after web services. You can always run your own fleet server.
+
 ## 0.1.185 — 2026-12-02
 
 - **You can buy a license, if you like.** Aurora Glass works fully either way and nothing ever stops working; a license supports its development and registers the app in your name. Settings › About has a License card with Buy a License and Enter License, and the website's welcome page after buying has a Register button that fills the key in for you. An unregistered copy says so quietly under the Settings sidebar's title.
