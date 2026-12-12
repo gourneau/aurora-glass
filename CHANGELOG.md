@@ -5,6 +5,11 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.190 — 2026-12-12
+
+- **A question from a closed terminal no longer keeps the bar asking.** If you closed the terminal an agent was waiting in, the bar stayed amber for up to a day and Answer had nowhere to go. Now a waiting row in the menu bar panel has a ✕ to dismiss it, and any working or waiting row has Dismiss in its details and right-click menu; when the app it ran in isn't open, the row says so and offers Dismiss instead of Answer. From the command line: `aurora dismiss <id>` (the first few characters will do; `aurora dismiss` lists them).
+- With Claude Code, Aurora Glass now notices by itself when an agent's process has quit, such as when its terminal window is closed, and drops what it was claiming within seconds. Codex's command line keeps its turns in a background service that outlives the window, so a Codex question from a closed window still needs Dismiss.
+
 ## 0.1.189 — 2026-12-02
 
 - Behind the scenes: Update Now's restart no longer carries settings meant only for test runs into the restarted app. Nothing changes for you; if you have 0.1.188, this is a good first update to try Update Now on (Settings › About › Check for Updates).
