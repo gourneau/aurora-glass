@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.191 — 2026-12-16
+
+- **Fixed: the fleet sender could eat your Mac's memory.** If this Mac is in a fleet, the background command that reports to it never gave memory back while agents were working. With several agents busy for a while it could reach many gigabytes, slow the Mac down and fill the disk with swap. It now frees its memory every time it sends, and a copy that still grows too big is replaced by a fresh one. Macs that aren't in a fleet were not affected.
+
 ## 0.1.190 — 2026-12-12
 
 - **A question from a closed terminal no longer keeps the bar asking.** If you closed the terminal an agent was waiting in, the bar stayed amber for up to a day and Answer had nowhere to go. Now a waiting row in the menu bar panel has a ✕ to dismiss it, and any working or waiting row has Dismiss in its details and right-click menu; when the app it ran in isn't open, the row says so and offers Dismiss instead of Answer. From the command line: `aurora dismiss <id>` (the first few characters will do; `aurora dismiss` lists them).
