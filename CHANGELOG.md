@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.192 — 2026-12-16
+
+- The background command that reports to your fleet uses about a sixth of the processor time it did while agents are working. It sends exactly the same things. Macs that aren't in a fleet never ran it.
+
 ## 0.1.191 — 2026-12-16
 
 - **Fixed: the fleet sender could eat your Mac's memory.** If this Mac is in a fleet, the background command that reports to it never gave memory back while agents were working. With several agents busy for a while it could reach many gigabytes, slow the Mac down and fill the disk with swap. It now frees its memory every time it sends, and a copy that still grows too big is replaced by a fresh one. Macs that aren't in a fleet were not affected.
