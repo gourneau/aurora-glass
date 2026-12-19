@@ -5,6 +5,10 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.193 — 2026-12-19
+
+- **Fixed: the aurora could freeze in place and stay frozen.** Sometimes, often after another app drew over the menu bar, the bar stopped getting new frames and stood still until you turned Aurora off and on. Now it notices within a couple of seconds and starts itself again, the same way that toggle did. Settings › System's report shows how many times this has happened.
+
 ## 0.1.192 — 2026-12-16
 
 - The background command that reports to your fleet uses about a sixth of the processor time it did while agents are working. It sends exactly the same things. Macs that aren't in a fleet never ran it.
