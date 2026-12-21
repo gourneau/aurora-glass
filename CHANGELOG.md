@@ -5,6 +5,13 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.1.194 — 2026-12-21
+
+- **Fixed: the aurora got choppier the longer it ran.** After a day or so without a restart its motion turned slightly uneven, and after a week some looks, such as Halo and Campfire, stuttered badly. It now stays as smooth as when you opened it.
+- **A frozen bar recovers for good.** The last version restarted a bar that had stopped moving; now it also switches to a steadier source of frames that other windows can't interrupt, so it shouldn't stop that way twice.
+- If the fluid's numbers ever break, it starts over by itself within a couple of seconds instead of leaving a flat patch.
+- Slow, dark gradients have a very fine, still texture meant to keep them from showing as steps.
+
 ## 0.1.193 — 2026-12-19
 
 - **Fixed: the aurora could freeze in place and stay frozen.** Sometimes, often after another app drew over the menu bar, the bar stopped getting new frames and stood still until you turned Aurora off and on. Now it notices within a couple of seconds and starts itself again, the same way that toggle did. Settings › System's report shows how many times this has happened.
