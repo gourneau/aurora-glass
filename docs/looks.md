@@ -11,7 +11,7 @@ The tables at the end are generated from the app itself by `./docs.sh`, so
 they list exactly what the app accepts.
 
 <!-- generated:version -->
-**This is format 1 of the look language, last changed in Aurora Glass 0.1.171.** Every value in the reference says which release it arrived in, and [Language versions](#language-versions) lists what each release changed.
+**This is format 1 of the look language, last changed in Aurora Glass 0.2.0.** Every value in the reference says which release it arrived in, and [Language versions](#language-versions) lists what each release changed.
 <!-- end generated:version -->
 
 ## Using one
@@ -240,7 +240,7 @@ when you press Apply.
 | `startwinkle` | how deeply the stars twinkle; 0 holds them steady | 0 – 2 | 0.1.47 |
 | `meteorlength` | how long a shooting star's tail is | 0.3 – 3 | 0.1.47 |
 | `fairies` | fairy flights, roughly how many a minute | 0 – 12 | 0.1.61 |
-| `engine` | 0 the fluid simulation, 1 the glow: soft pools of color drifting along the bar, 2 fire: flames licking up from the bar's bottom edge; 1 and 2 are far lighter on the GPU | 0 – 2 | 0.1.118 |
+| `engine` | 0 fluid, 1 glow, 2 fire, 3 Nightfall, 4 Prism, 5 Ember Sky, 6 Lagoon, 7 Platinum, 8 Afterimage, 9 Polar Curtains, 10 Orchid Ice, 11 Afterglow, 12 Sea Glass, 13 Stardust, 14 Peach Silk, 15 Moonstone, 16 Electric Silk | 0 – 16 | 0.1.118 |
 | `fairytrail` | how long a fairy's trail of sparkles lingers | 0.3 – 3 | 0.1.61 |
 
 **Motion**
@@ -280,6 +280,8 @@ when you press Apply.
 | Palette | Colors, bar first |
 |---|---|
 | Classic Aurora | `#0dff8c #26f2cc #598cff #d94df2` |
+| Polar Night | `#06ff63 #05d6f0 #1f3dff #a624ff` |
+| Blue Hour | `#06e8ff #0e45ff #7a1aff #ff247a` |
 | Solar Storm | `#ff4729 #ff9e33 #f2338c #8c1fd9` |
 | Arctic Ice | `#33f2ff #59a6ff #8c73ff #d9ebff` |
 | Nebula | `#591abf #d933b3 #408cff #ffcc73` |
@@ -303,6 +305,24 @@ when you press Apply.
 | River | `#08336b #1466c7 #40b8f2 #d1f2ff` |
 | Ocean | `#052b4d #05548c #14949e #b8f2eb` |
 | Monochrome Glass | `#a6c7f2 #d9ebff #738cbf #ffffff` |
+| Nightfall | `#08ed9c #37f9b8 #8148ec #ae4af9` |
+| Prism | `#21e0d6 #6b59f5 #ec68c2 #ffc4a0` |
+| Ember Sky | `#37226e #db486d #ffa137 #fff1b6` |
+| Lagoon | `#06477c #08b7c9 #62f4d0 #95f6e8` |
+| Platinum | `#28314f #506ea7 #aacde8 #dbe6ff` |
+| Afterimage | `#02d4ea #3e25da #e62b9f #f33169` |
+| Polar Curtains | `#086789 #20f294 #5065fc #b060fc` |
+| Orchid Ice | `#03becb #5551ff #fa459e #ff72a2` |
+| Afterglow | `#522084 #f34967 #ffa550 #ffd398` |
+| Sea Glass | `#035492 #08b7c9 #62f4d0 #95f6e8` |
+| Stardust | `#2d339c #694ce2 #e779c9 #78bdff` |
+| Peach Silk | `#773661 #f24973 #ffaf86 #ffe1ad` |
+| Moonstone | `#34426c #7684b9 #9bcbe0 #dbe6ff` |
+| Electric Silk | `#00d5cf #473bfa #e626af #ff5071` |
+| Fjord | `#0df794 #00ccce #313cd2 #a035e4` |
+| Silver Mist | `#7387af #9bacdc #5879a3 #b0cfdf` |
+| Midnight | `#24246d #5255ec #974eeb #fb9abe` |
+| Velvet | `#0a082b #337cd6 #7229d8 #f94878` |
 <!-- end generated:palettes -->
 
 ### The built-in looks
@@ -310,11 +330,11 @@ when you press Apply.
 <!-- generated:looks -->
 | Look | About | Options |
 |---|---|---|
-| Northern Lights | Green curtains rolling into violet. | Brightness, Glow |
+| Northern Lights | Jade and turquoise rolling into violet. | Brightness, Glow |
 | Glacier Drift | Slow, wide, pale blue. | Brightness, Glow |
 | Deep Nebula | Rich swirling color, slow bloom. | Brightness, Glow |
 | Whisper | Barely there. For when you want it subtle. | Brightness |
-| Flurry | The old OS X screensaver: bright hue-cycling streamers. | Brightness, Glow |
+| Flurry | Long streamers of ice blue, iris and rose. | Brightness, Glow |
 | Lavender Ribbon | A narrow ribbon of lavender light, with a green fringe below. | Brightness, Glow |
 | Red Arc | A deep red arc, shifting slowly. | Brightness, Glow |
 | Solar Wind | Swirling strands of cyan and white. | Brightness, Glow |
@@ -333,6 +353,24 @@ when you press Apply.
 | River | A blue current running along the bar, quick and streaked with light. | Brightness, Glow |
 | Ocean | Slow, deep swells of navy and teal, with seafoam where they break. | Brightness, Glow |
 | Rave | Loud, fast, hue-cycling. You asked for cool. | Brightness, Glow |
+| Nightfall | The Away sky, close enough to see the folds. | Brightness, Glow |
+| Prism | Long facets of glass in parallax. | Brightness, Glow |
+| Ember Sky | A pale sun disappearing into plum. | Brightness, Glow |
+| Lagoon | Reflections through overlapping lenses. | Brightness, Glow |
+| Platinum | Quiet reflections on smoked glass. | Brightness, Glow |
+| Afterimage | A soft sequence of refracted stage lights. | Brightness, Glow |
+| Polar Curtains | Curtains of jade and violet. | Brightness, Glow |
+| Orchid Ice | Orchid, ice and cobalt in counterflow. | Brightness, Glow |
+| Afterglow | A slow change from blue hour to apricot. | Brightness, Glow |
+| Sea Glass | Light refracting through deep water. | Brightness, Glow |
+| Stardust | Faint violet clouds and drifting starlight. | Brightness, Glow |
+| Peach Silk | Petal pink and amber drifting past each other. | Brightness, Glow |
+| Moonstone | Silver light on a muted blue field. | Brightness, Glow |
+| Electric Silk | Quick sweeps of turquoise, pink and indigo. | Brightness, Glow |
+| Fjord | The night sky over open water, jade to violet. | Brightness, Glow |
+| Silver Mist | Glacial blue and pearl in quiet motion. | Brightness, Glow |
+| Midnight | Starlight over a slowly turning violet sky. | Brightness, Glow |
+| Velvet | A slow glow of rose and cool blue through dark glass. | Brightness, Glow |
 <!-- end generated:looks -->
 
 ## Language versions
@@ -352,6 +390,7 @@ reference keeps track of both.
   later sees the fairies.
 
 <!-- generated:history -->
+- **0.2.0** — `engine 3` through `16` select the new light studies, from Nightfall through Electric Silk.
 - **0.1.171** — `tempo` goes down to 0.05, a twentieth of Normal; it stopped at 0.15.
 - **0.1.145** — An `option exposure` slider moves `background` too, up to half or double the look's own. A file reads as it always did: `set exposure` alone still moves only `exposure`. New values: `background`.
 - **0.1.136** — `engine 2`: fire, flames licking up from the bar's bottom edge.
