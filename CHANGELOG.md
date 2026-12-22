@@ -5,6 +5,23 @@ What changed in each release of Aurora Glass, newest first. Downloads are at
 
 ## Unreleased
 
+## 0.2.1 — 2026-12-21
+
+- **Nightfall flows across wide displays.** The 0.2.0 test build had a straight seam through the middle of a 5K menu bar. We caught it before public rollout.
+
+- **New looks for the menu bar.** Try Nightfall for the curtains of light from the Away screen, Prism for shifting facets of glass, or Stardust for drifting points of light. Choose any of the new looks in Looks & Colors and mix in your favorite colors. Your existing look stays selected.
+- **Choose how an agent gets your attention.** In Settings → Attention, preview First Light, Cascade and Sunbreak. Classic keeps the original streamers. To see them, use Behind windows in Display and choose Streamers once or Streamers until I answer in Attention. If your look already has tails, those still brighten when an agent needs you.
+
+- **A quieter night sky.** The Away screen and setup now draw smoother curtains against deeper indigo, with soft starlight and ripples on the lake. The sky takes less GPU time to draw on the M4 we tested.
+
+- **Set the pace first.** Looks & Colors puts the speed slider at the top with four shortcuts, from Barely moving to Lively. Built-in looks still start at Calm. The previews show a wider stretch of each look and no longer have a black stripe on shorter menu bars.
+
+- **Softer waves of light.** The tiny fingers that peeled away from the top of the bar and the line that seemed stuck in place are gone. Northern Lights drifts from jade to violet, and Flurry moves through ice blue, iris and rose.
+
+## 0.2.0 — 2026-12-21
+
+- Test build only. The new looks and streamers shipped publicly in 0.2.1.
+
 ## 0.1.194 — 2026-12-21
 
 - **Fixed: the aurora got choppier the longer it ran.** After a day or so without a restart its motion turned slightly uneven, and after a week some looks, such as Halo and Campfire, stuttered badly. It now stays as smooth as when you opened it.
